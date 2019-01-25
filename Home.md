@@ -13,7 +13,7 @@ The Lusas_Toolkit contains methods for Pushing and pulling various BHoM Objects 
 
 - [Comparison tables of the BHoM and MidasCivil types](https://github.com/BuroHappoldEngineering/MidasCivil_Toolkit/wiki/BHoM-Midas-Object-Relations)
 
-- [Known issues](https://github.com/BHoM/Lusas_Toolkit/wiki/Known-Issues)
+- [Known issues](https://github.com/BuroHappoldEngineering/MidasCivil_Toolkit/wiki/Known-Issues)
 
 - [Midas specific features](https://github.com/BHoM/Lusas_Toolkit/wiki/Lusas-Specific-Adapter-Features)
 
