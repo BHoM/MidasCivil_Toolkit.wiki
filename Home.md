@@ -1,4 +1,4 @@
-The Lusas_Toolkit contains methods for Pushing and pulling various BHoM Objects to Lusas. The toolkit is built and tested for Lusas_Toolkit 17-0.2.
+The MidasCivil_Toolkit contains methods for Pushing and pulling various BHoM Objects to MidasCivil. The toolkit is built and tested for MidasCivil 2019 v1.1.
 
 ## General information
 
