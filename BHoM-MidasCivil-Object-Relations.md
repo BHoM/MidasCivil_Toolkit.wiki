@@ -1,8 +1,8 @@
-The following outlines what BHoM type that corresponds to each of the Midas types supported
+The following outlines what BHoM type that corresponds to each of the MidasCivil types supported
 
 ## Elements
 
-|BHoM type | Midas type | Notes | Implementation |
+|BHoM type | MidasCivil type | Notes | Implementation |
 |:---|:---|:---|:---|
 | Node | Node| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | Bar  | Element| Beam element| <ul><li>[ ] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -25,7 +25,7 @@ The following outlines what BHoM type that corresponds to each of the Midas type
 
 ## Section Properties
 ### Steel Sections
-|BHoM Type | Midas Type | Notes | Implementation |
+|BHoM Type | MidasCivil Type | Notes | Implementation |
 |:---|:---|:---|:---|
 | RectangleProfile | _NotImplemented_  | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BoxProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -43,7 +43,7 @@ The following outlines what BHoM type that corresponds to each of the Midas type
 | KiteProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ### Concrete Sections
-|BHoM Type | Midas Type | Notes | Implementation |
+|BHoM Type | MidasCivil Type | Notes | Implementation |
 :---|:---|:---|:---|
 | CircularProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | FreeFormProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -53,7 +53,7 @@ The following outlines what BHoM type that corresponds to each of the Midas type
 
 ## Loading
 
-|BHoM Type | Midas Type | Notes | Implementation|
+|BHoM Type | MidasCivil Type | Notes | Implementation|
 :---|:---|:---|:---|
 | Loadcase | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | LoadCombinations | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -72,7 +72,7 @@ The following outlines what BHoM type that corresponds to each of the Midas type
 
 ## Results
 
-|BHoM Type | Midas Type | Default Axis |Notes | Implementation |
+|BHoM Type | MidasCivil Type | Default Axis |Notes | Implementation |
 :---|:---|:---|:---|:---|
 | NodeReaction | _NotImplemented_ | | | <ul><li>[ ] Read </li></ul>  | 
 | NodeDisplacement | _NotImplemented_  | | | <ul><li>[ ] Read </li></ul>  | 
