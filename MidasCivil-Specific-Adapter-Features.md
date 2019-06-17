@@ -1,3 +1,6 @@
+### Usage
+The MidasCivil Adapter does not use an API, instead text files are produced. The files need to be loaded in using MidasCivil's MCT Command Shell. There is a compute method that combines all the text files in to a single MCT file.
+
 ### Properties
 #### SurfaceProperty
 Thickness properties in MidasCivil do not have a name. When the SurfaceProperty is read, it is assigned the name "t = `panel.SurfaceProperty.Thickness()`m". This is required to invoke the comparer and to avoid duplicates occuring.
