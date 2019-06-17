@@ -4,10 +4,10 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 
 |BHoM type | MidasCivil type | Notes | Implementation |
 |:---|:---|:---|:---|
-| Node | Node| | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| Bar  | Element| Beam element| <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| FeMesh | Element | Planar element | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| RigidLink | Rigid Link |  | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Node | Node| | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| Bar  | Element| Beam element| <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| FeMesh | Element | Planar element | <ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| RigidLink | Rigid Link |  | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 
 ## Properties
@@ -17,7 +17,7 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 | Material | Isotropic Material | See material type for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  |  
 | ISectionProperty | Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | SurfaceProperty | Thickness | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| LinkConstraint | Elastic Link | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| LinkConstraint | Elastic Link | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Material type
 |BHoM Type | MidasCivil Type | Notes | Implementation |
@@ -37,7 +37,7 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 | CircleProfile| | Solid Circle Section ||<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | TubeProfile | Pipe Section ||<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | IProfile| I-Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| TProfile | T-Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| GeneralisedTProfile | _NotImplemented_ | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | FabricatedIProfile | Value I Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | AngleProfile| Angle Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  |  
 | ChannelProfile | Channel Section |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
@@ -49,11 +49,11 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 ### Concrete Sections
 |BHoM Type | MidasCivil Type | Notes | Implementation |
 :---|:---|:---|:---|
-| CircularProfile | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| FreeFormProfile | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| RectangleProfile | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| SectionFromProfile | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| TProfile | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| CircularProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| FreeFormProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| RectangleProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| SectionFromProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| TProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Loading
 
@@ -61,7 +61,7 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 :---|:---|:---|:---|
 | Loadcase | Static Load Case| |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | LoadCombinations | Load Combinations| |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| GravityLoad | Self Weight ||<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| GravityLoad | Self Weight | Applied to all elements in the model irrespective of what elements are specified |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | PointForce | Nodal Load ||<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | PointDisplacement | Specified Displacement |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointAcceleration | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -69,7 +69,7 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 | BarUniformlyDistributedLoad | Element Beam Load - Uniform Loads / Moments | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | BarVaryingDistributedLoad | Element Beam Load - Uniform Loads / Moments | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | BarPointLoad | Element Beam Load - Concentrated Forces / Moments| |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| BarPrestressLoad | Prestress Beam Loads |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| BarPrestressLoad | Prestress Beam Loads | _NotImplemented_ |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarTemperatureLoad | Element Temperatures |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | AreaUniformlyDistributedLoad | Pressure Load|  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | AreaTemperatureLoad | Element Temperatures | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
