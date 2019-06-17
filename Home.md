@@ -15,5 +15,5 @@ The MidasCivil_Toolkit contains methods for Pushing and pulling various BHoM Obj
 
 - [Known issues](https://github.com/BuroHappoldEngineering/MidasCivil_Toolkit/wiki/Known-Issues)
 
-- [Midas specific features](https://github.com/BuroHappoldEngineering/MidasCivil_Toolkit/wiki/MidasCivil-Specific-Adapter-Features)
+- [MidasCivil specific features](https://github.com/BuroHappoldEngineering/MidasCivil_Toolkit/wiki/MidasCivil-Specific-Adapter-Features)
 
