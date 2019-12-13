@@ -14,7 +14,3 @@ It is possible in MidasCivil to apply both a spring and a support to the same no
 
 #### Beam Releases
 Beam Releases cannot be pushed as a individual BHoM object; it must be pushed along with a bar. This is because Midas Bar Releases are always related to a bar.
-
-### Loads
-#### GravityLoad
-As of MidasCivil v2.2 the GravityLoad parsing has changed, so users will be unable to push GravityLoad objects. This is logged in [#121](https://github.com/BuroHappoldEngineering/MidasCivil_Toolkit/issues/121).
