@@ -1,9 +1,12 @@
 ### Usage
-The MidasCivil Adapter does not use an API, instead text files are produced. The files need to be loaded in using MidasCivil's MCT Command Shell. There is a compute method that combines all the text files in to a single MCT file.
+The MidasCivil Adapter does not use an API, instead text files are produced. The files need to be loaded in using MidasCivil's MCT Command Shell. The following method can be used to combine text files: 
+`BH.Engine.MidasCivil.Computer.CombineTextFiles(filepath, types, active)`
 
 ### Properties
 #### SurfaceProperty
 Thickness properties in MidasCivil do not have a name. When the SurfaceProperty is read, it is assigned the name "t = `panel.SurfaceProperty.Thickness()`m". This is required to invoke the comparer and to avoid duplicates occuring.
+
+Thickness objectives in MidasCivil now own a name property from MidasCivil 2020 (v8.8.5) onwards as detailed in https://github.com/BuroHappoldEngineering/MidasCivil_Toolkit/issues/141. This is available in the MCT Command Shell but not in the user interface (UI).
 
 ### Loads
 #### GravityLoad
