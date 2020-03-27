@@ -53,5 +53,5 @@ To pull results from MidasCivil there some manual steps that must be carried out
 1. Display all results in MidasCivil.
 2. Export to Excel, do not change the file name.
 3. Save file to the same folder as the .mcb file.
-
+![Pull results from MidasCivil_Toolkit](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Videos/MidasCivil_Toolkit/PullResults.gif)
 
