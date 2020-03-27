@@ -48,6 +48,10 @@ When a GravityLoad object is Pushed, it will be applied to all objects irrespect
 #### BarDistributedLoad/BarVaryingDistributedLoad/BarPointForce
 The distance used on a BarDistributedLoad BarVaryingDistrbutedLoad BarPointForce all use parametric distances when Pushed or Pulled to Midas. The MidasCivil_Toolkit has no way of distinguishing whether the object Pulled from MidasCivil_Toolkit is using an absolute or parametric distance, therefore users must always use parametric distances to comply with the BHoM objects.
 
-
+### Pulling Results
+To pull results from MidasCivil there some manual steps that must be carried out first:
+1. Display all results in MidasCivil.
+2. Export to Excel, do not change the file name.
+3. Save file to the same folder as the .mcb file.
 
 
