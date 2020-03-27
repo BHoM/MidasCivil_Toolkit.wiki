@@ -19,12 +19,16 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 | SurfaceProperty | Thickness | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | LinkConstraint | Elastic Link | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
-## Material type
-|BHoM Type | MidasCivil Type | Notes | Implementation |
+## Material
+When a material is pushed to MidasCivil, a user defined material will be created irrespective of the type provided (except for Steel and Concrete). When the material object is pulled from MidasCivil, the type will default to GenericIsoptropic or GenericOrthotropic unless they were defined as steel or concrete.
+|BHoM Type | Lusas Type | Notes | Implementation |
 |:---|:---|:---|:---|
-| Material (Concrete) | Material (Concrete) | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| Material (Steel) | Material (Steel) | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| Material (General) | Material (User Defined) | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Steel | Steel | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Concrete | Concrete | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Timber | User defined| |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| Aluminium | User defined ||<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| GenericIsoptropic | User defined | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| GenericOrthotropic | User defined | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 
 
 ## Section Properties
@@ -46,24 +50,23 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 | FreeformProfile | _NotSupported_ | | <ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | KiteProfile | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
-### Concrete Sections
-|BHoM Type | MidasCivil Type | Notes | Implementation |
+### Sections
+|BHoM Type | Lusas Type | Notes | Implementation |
 :---|:---|:---|:---|
-| CircularProfile |  | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
-| FreeFormProfile | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
-| RectangleProfile | _ | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
-| SectionFromProfile | _ | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
-| TProfile |  | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[x] Delete </li></ul>  | 
+| SteelSection| Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| ConcreteSection| Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| TimberSection| Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| AluminiumSection| Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| GenericSection| Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Loading
-
 |BHoM Type | MidasCivil Type | Notes | Implementation|
 :---|:---|:---|:---|
 | Loadcase | Static Load Case| |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | LoadCombinations | Load Combinations| |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | GravityLoad | Self Weight | Applied to all elements in the model irrespective of what elements are specified |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | PointForce | Nodal Load ||<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
-| PointDisplacement | Specified Displacement |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| PointDisplacement | _Not Implemented_ |  |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointAcceleration | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | PointVelocity | _Not Implemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | BarUniformlyDistributedLoad | Element Beam Load - Uniform Loads / Moments | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
@@ -75,15 +78,17 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 | AreaTemperatureLoad | Element Temperatures | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 
 ## Results
-
-|BHoM Type | MidasCivil Type | Default Axis |Notes | Implementation |
+|BHoM Type | Lusas Type | Default Axis |Notes | Implementation |
 :---|:---|:---|:---|:---|
-| NodeReaction | Reaction | | | <ul><li>[ ] Read </li></ul>  | 
-| NodeDisplacement | Displacements | | | <ul><li>[ ] Read </li></ul>  | 
-| BarForce | Beam Force  | | | <ul><li>[ ] Read </li></ul>  | 
-| BarDeformation | Displacements | | | <ul><li>[ ] Read </li></ul>  | 
-| BarStress | Beam Stress| | | <ul><li>[ ] Read </li></ul>  | 
-| BarStrain | _NotImplemented_ | | | <ul><li>[ ] Read </li></ul>  | 
-| MeshResults | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
-| GlobalReactions | Reaction | | | <ul><li>[ ] Read </li></ul>  | 
+| NodeReaction | Reactions | Global | | <ul><li>[x] Read </li></ul>  | 
+| NodeDisplacement | Displacements | Global | | <ul><li>[x] Read </li></ul>  | 
+| BarForce | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| BarDeformation | _NotImplemented_  | Global| | <ul><li>[ ] Read </li></ul>  | 
+| BarStress | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| BarStrain | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| MeshDisplacement | _NotImplemented_  | Global | | <ul><li>[ ] Read </li></ul>  | 
+| MeshForce | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| MeshStress | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| MeshVonMises | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
+| GlobalReactions | _NotImplemented_ | Global | | <ul><li>[ ] Read </li></ul>  | 
 | ModalDynamics | _NotImplemented_ | - | | <ul><li>[ ] Read </li></ul>  | 
