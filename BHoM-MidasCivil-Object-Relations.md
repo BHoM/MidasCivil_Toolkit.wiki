@@ -14,7 +14,7 @@ The following outlines what BHoM type that corresponds to each of the MidasCivil
 
 |BHoM type | Midas type | Notes | Implementation |
 :---|:---|:---|:---|
-| Material | Isotropic Material | See material type for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  |  
+| Material | User defined material | See material type for more details | <ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  |  
 | ISectionProperty | Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | SurfaceProperty | Thickness | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | LinkConstraint | Elastic Link | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
