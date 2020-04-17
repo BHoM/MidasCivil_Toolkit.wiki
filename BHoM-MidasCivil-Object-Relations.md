@@ -51,7 +51,7 @@ When a material is pushed to MidasCivil, a user defined material will be created
 | KiteProfile | _NotSupported_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ### Sections
-|BHoM Type | Lusas Type | Notes | Implementation |
+|BHoM Type | MidasCivil Type | Notes | Implementation |
 :---|:---|:---|:---|
 | SteelSection| Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 | ConcreteSection| Section | |<ul><li>[x] Create</li><li>[x] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
@@ -78,7 +78,7 @@ When a material is pushed to MidasCivil, a user defined material will be created
 | AreaTemperatureLoad | Element Temperatures | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 
 ## Results
-|BHoM Type | Lusas Type | Default Axis |Notes | Implementation |
+|BHoM Type | MidasCivil Type | Default Axis |Notes | Implementation |
 :---|:---|:---|:---|:---|
 | NodeReaction | Reactions | Global | | <ul><li>[x] Read </li></ul>  | 
 | NodeDisplacement | Displacements | Global | | <ul><li>[x] Read </li></ul>  | 
