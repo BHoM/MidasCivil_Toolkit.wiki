@@ -80,14 +80,14 @@ When a material is pushed to MidasCivil, a user defined material will be created
 ## Results
 |BHoM Type | MidasCivil Type | Default Axis |Notes | Implementation |
 :---|:---|:---|:---|:---|
-| NodeReaction | Reactions | Global | | <ul><li>[x] Read </li></ul>  | 
-| NodeDisplacement | Displacements | Global | | <ul><li>[x] Read </li></ul>  | 
-| BarForce | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| NodeReaction | Reactions | Global |Export "Reaction" excel file | <ul><li>[x] Read </li></ul>  | 
+| NodeDisplacement | Displacements | Global |Export "Displacement" excel file | <ul><li>[x] Read </li></ul>  | 
+| BarForce | _NotImplemented_  | Local | Export "Beam force" excel file | <ul><li>[x] Read </li></ul>  | 
 | BarDeformation | _NotImplemented_  | Global| | <ul><li>[ ] Read </li></ul>  | 
-| BarStress | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| BarStress | _NotImplemented_  | Local |Export "Beam stress" excel file | <ul><li>[x] Read </li></ul>  | 
 | BarStrain | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
 | MeshDisplacement | _NotImplemented_  | Global | | <ul><li>[ ] Read </li></ul>  | 
-| MeshForce | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
+| MeshForce | _NotImplemented_  | Local |Export "Plate Force (Unit Length)" excel file | <ul><li>[x] Read </li></ul>  | 
 | MeshStress | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
 | MeshVonMises | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
 | GlobalReactions | _NotImplemented_ | Global | | <ul><li>[ ] Read </li></ul>  | 
