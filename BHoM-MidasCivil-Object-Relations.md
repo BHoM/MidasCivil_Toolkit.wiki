@@ -78,16 +78,17 @@ When a material is pushed to MidasCivil, a user defined material will be created
 | AreaTemperatureLoad | Element Temperatures | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 
 ## Results
+Please note MidasCivil does not currently support the conversion of results to SI units, this has been raised here [#207](https://github.com/BHoM/MidasCivil_Toolkit/issues/207).
 |BHoM Type | MidasCivil Type | Default Axis |Notes | Implementation |
 :---|:---|:---|:---|:---|
-| NodeReaction | Reactions | Global |Export "Reaction" excel file | <ul><li>[x] Read </li></ul>  | 
-| NodeDisplacement | Displacements | Global |Export "Displacement" excel file | <ul><li>[x] Read </li></ul>  | 
-| BarForce | _NotImplemented_  | Local | Export "Beam force" excel file | <ul><li>[x] Read </li></ul>  | 
+| NodeReaction | Reactions | Global | Export "Reaction" Excel file | <ul><li>[x] Read </li></ul>  | 
+| NodeDisplacement | Displacements | Global | Export "Displacement" Excel file | <ul><li>[x] Read </li></ul>  | 
+| BarForce | Beam Force  | Local | Export "Beam force" excel file | <ul><li>[x] Read </li></ul>  | 
 | BarDeformation | _NotImplemented_  | Global| | <ul><li>[ ] Read </li></ul>  | 
-| BarStress | _NotImplemented_  | Local |Export "Beam stress" excel file | <ul><li>[x] Read </li></ul>  | 
+| BarStress | Bean Stress  | Local | Export "Beam Stress" Excel file | <ul><li>[x] Read </li></ul>  | 
 | BarStrain | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
 | MeshDisplacement | _NotImplemented_  | Global | | <ul><li>[ ] Read </li></ul>  | 
-| MeshForce | _NotImplemented_  | Local |Export "Plate Force (Unit Length)" excel file | <ul><li>[x] Read </li></ul>  | 
+| MeshForce | Plate Force (Unit Length)  | Local | Export "Plate Force (Unit Length)" Excel file | <ul><li>[x] Read </li></ul>  | 
 | MeshStress | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
 | MeshVonMises | _NotImplemented_ | Local | | <ul><li>[ ] Read </li></ul>  | 
 | GlobalReactions | _NotImplemented_ | Global | | <ul><li>[ ] Read </li></ul>  | 
