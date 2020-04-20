@@ -83,7 +83,7 @@ Please note MidasCivil does not currently support the conversion of results to S
 :---|:---|:---|:---|:---|
 | NodeReaction | Reactions | Global | Export "Reaction" Excel file | <ul><li>[x] Read </li></ul>  | 
 | NodeDisplacement | Displacements | Global | Export "Displacement" Excel file | <ul><li>[x] Read </li></ul>  | 
-| BarForce | Beam Force  | Local | Export "Beam force" excel file | <ul><li>[x] Read </li></ul>  | 
+| BarForce | Beam Force  | Local | Export "Beam force" Excel file | <ul><li>[x] Read </li></ul>  | 
 | BarDeformation | _NotImplemented_  | Global| | <ul><li>[ ] Read </li></ul>  | 
 | BarStress | Bean Stress  | Local | Export "Beam Stress" Excel file | <ul><li>[x] Read </li></ul>  | 
 | BarStrain | _NotImplemented_  | Local | | <ul><li>[ ] Read </li></ul>  | 
