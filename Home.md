@@ -1,4 +1,4 @@
-The MidasCivil_Toolkit contains methods for Pushing and pulling various BHoM Objects to MidasCivil. The toolkit is built and tested for MidasCivil 2019 v1.1.
+The MidasCivil_Toolkit contains methods for Pushing and pulling various BHoM Objects to MidasCivil. Please refer to the [ReadMe](https://github.com/BHoM/MidasCivil_Toolkit#known-versions-of-software-supported) to see which versions are supported.
 
 ## General information
 
