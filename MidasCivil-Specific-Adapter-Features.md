@@ -4,7 +4,12 @@ To use the MidasCivil_Adapter you will need an `.mcb` file (this can be empty) s
 
 ![MidasCivilFolderStructure](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/MidasCivil_Toolkit/FolderStructure.PNG)
 
-We recommend exporting the `.mct` file, even if the `.mcb` file is blank. This will take in to account any existing objects in your model when you push. Also, it automatically allows the Adapter to recognise what version of MidasCivil you are using. Here is how to export an `.mct` file:
+We recommend exporting the `.mct` file, even if the `.mcb` file is blank. This will take in to account the following:
+- Any existing objects in your model when you push
+- The version of MidasCivil you are using 
+- The units you are using in your MidasCivil file
+
+Here is how to export an `.mct` file:
 
 ![MCTExport](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/MidasCivil_Toolkit/MidasCivilMCTExport.gif)
 
@@ -23,6 +28,16 @@ Otherwise, the version can be overridden at Adapter level using the constructor.
 
 Lastly, if an `.mct` file is not provided, and the version is not overridden then a default version will be assumed.
 
+### Units
+The BHoM is defined in SI units as per the [units convention](https://github.com/BHoM/documentation/wiki/BHoM-Units-conventions). 
+
+The MidasCivil_Toolkit has functionality to convert from SI units to the following units (and their derivatives) through the use of the [Localisation_Toolkit](https://github.com/BHoM/Localisation_Toolkit):
+- Length: M, CM, MM, FT, IN
+- Force: N, KN, KGF, TONF, LBF, KIPS
+- Temperature: C, F
+
+Note that Metric and Imperial units are not supported together i.e. KIPS/M.
+
 ### Combining Text Files
 When pushing models lots of individual .txt files can be generated. Therefore, it is convinient to combine them all so that a single file can be loaded in to MidasCivil. The method is:
 `BH.Engine.MidasCivil.Compute.CombineTextFiles(filepath, types, active)`
@@ -39,7 +54,7 @@ Note: The filepath is the `.mcb` file, and not the Adapter object:
 #### SurfaceProperty
 Thickness properties in MidasCivil do not have a name. When the SurfaceProperty is read, it is assigned the name "t = `panel.SurfaceProperty.Thickness()`m". This is required to invoke the comparer and to avoid duplicates occuring.
 
-Thickness objectives in MidasCivil now own a name property from MidasCivil 2020 (v8.8.5) onwards as detailed in https://github.com/BuroHappoldEngineering/MidasCivil_Toolkit/issues/141. This is available in the MCT Command Shell but not in the user interface (UI).
+Thickness objectives in MidasCivil now own a name property from MidasCivil 2020 (v8.8.5) onwards as detailed in [#141](https://github.com/BuroHappoldEngineering/MidasCivil_Toolkit/issues/141). This is available in the MCT Command Shell but not in the user interface (UI).
 
 ### Loads
 #### GravityLoad
@@ -55,3 +70,4 @@ To pull results from MidasCivil there some manual steps that must be carried out
 3. Save file to the same folder as the .mcb file.
 ![Pull results from MidasCivil_Toolkit](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Videos/MidasCivil_Toolkit/PullResults.gif)
 
+Please note that when pulling results from MidasCivil in some unit configurations there can be a small (0.2%) impact on the accuracy of results. This is due to the default setting of number of decimal places in the Style Dialogue and the exported results. To rectify this, simply increase the number of decimal places in the Style Dialogue before exporting the `.csv` files.
