@@ -2,7 +2,7 @@
 ### Folder Structure 
 To use the MidasCivil_Adapter you will need an `.mcb` file (this can be empty) saved in a separate folder. We recommend a separate folder for each model so you can store the `.mcb`, `.mct` and any associated results. 
 
-![MidasCivilFolderStructure](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/MidasCivil_Toolkit/FolderStructure.PNG)
+![MidasCivilFolderStructure(https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Images/MidasCivil_Toolkit/FolderStructure.PNG)
 
 We recommend exporting the `.mct` file, even if the `.mcb` file is blank. This will take in to account the following:
 - Any existing objects in your model when you push
@@ -11,14 +11,14 @@ We recommend exporting the `.mct` file, even if the `.mcb` file is blank. This w
 
 Here is how to export an `.mct` file:
 
-![MCTExport](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/MidasCivil_Toolkit/MidasCivilMCTExport.gif)
+![MCTExport](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Images/MidasCivil_Toolkit/MidasCivilMCTExport.gif)
 
 ### Adapter
 The Adapter requires you to point to a `.mcb` file. As the Adapter does not use an API it is not required when Pushing and Pulling objects. However, we feel it is useful to have a session of MidasCivil open with the file you intend to Push objects too. 
 
 Running the adapter will read the `.mct` file and breakdown all the sections in to individual text files:
 
-![MidasCivilRunAdapter](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/MidasCivil_Toolkit/MidasCivilRunAdapter.gif)
+![MidasCivilRunAdapter](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Images/MidasCivil_Toolkit/MidasCivilRunAdapter.gif)
 When pushing objects the adapter will read the current `.txt` file before pushing or create a new .txt file.
 
 ### Version
@@ -39,15 +39,15 @@ The MidasCivil_Toolkit has functionality to convert from SI units to the followi
 Note that Metric and Imperial units are not supported together i.e. KIPS/M.
 
 ### Combining Text Files
-When pushing models lots of individual .txt files can be generated. Therefore, it is convinient to combine them all so that a single file can be loaded in to MidasCivil. The method is:
+When pushing models lots of individual .txt files can be generated. Therefore, it is convenient to combine them all so that a single file can be loaded in to MidasCivil. The method is:
 `BH.Engine.MidasCivil.Compute.CombineTextFiles(filepath, types, active)`
 
 Note: The filepath is the `.mcb` file, and not the Adapter object:
 
-![CombineTextFiles](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/MidasCivil_Toolkit/CombineTextFiles.PNG)
+![CombineTextFiles](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Images/MidasCivil_Toolkit/CombineTextFiles.PNG)
 
 ### Loading an .mct file to MidasCivil
-![MidasCivilLoadMCT](https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/MidasCivil_Toolkit/MidasCivilLoadMCT.gif)
+![MidasCivilLoadMCT](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Images/MidasCivil_Toolkit/MidasCivilLoadMCT.gif)
 
 ## Adapter Specific Features
 ### Properties
