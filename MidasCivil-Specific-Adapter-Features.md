@@ -2,7 +2,7 @@
 ### Folder Structure 
 To use the MidasCivil_Adapter you will need an `.mcb` file (this can be empty) saved in a separate folder. We recommend a separate folder for each model so you can store the `.mcb`, `.mct` and any associated results. 
 
-[MidasCivilFolderStructure(https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Images/MidasCivil_Toolkit/FolderStructure.PNG)
+![MidasCivilFolderStructure](https://github.com/BuroHappoldEngineering/BuroHappold_documentation/blob/master/Images/MidasCivil_Toolkit/FolderStructure.PNG)
 
 We recommend exporting the `.mct` file, even if the `.mcb` file is blank. This will take in to account the following:
 - Any existing objects in your model when you push
