@@ -2,7 +2,7 @@
 ### Folder Structure 
 To use the MidasCivil_Adapter you will need an `.mcb` file (this can be empty) saved in a separate folder. We recommend a separate folder for each model so you can store the `.mcb`, `.mct` and any associated results. 
 
-![MidasCivilFolderStructure](https://github.com/BHoM/documentation/blob/master/wiki/images/MidasCivil_Toolkit/FolderStructure.PNG)
+![MidasCivilFolderStructure](https://github.com/BHoM/documentation/blob/main/wiki/images/MidasCivil_Toolkit/FolderStructure.PNG)
 
 We recommend exporting the `.mct` file, even if the `.mcb` file is blank. This will take in to account the following:
 - Any existing objects in your model when you push
@@ -11,14 +11,14 @@ We recommend exporting the `.mct` file, even if the `.mcb` file is blank. This w
 
 Here is how to export an `.mct` file:
 
-![MCTExport](https://github.com/BHoM/documentation/blob/master/wiki/videos/MidasCivil_Toolkit/MidasCivilMCTExport.gif)
+![MCTExport](https://github.com/BHoM/documentation/blob/main/wiki/videos/MidasCivil_Toolkit/MidasCivilMCTExport.gif)
 
 ### Adapter
 The Adapter requires you to point to a `.mcb` file. As the Adapter does not use an API it is not required when Pushing and Pulling objects. However, we feel it is useful to have a session of MidasCivil open with the file you intend to Push objects too. 
 
 Running the adapter will read the `.mct` file and breakdown all the sections in to individual text files:
 
-![MidasCivilRunAdapter](https://github.com/BHoM/documentation/blob/master/wiki/videos/MidasCivil_Toolkit/MidasCivilRunAdapter.gif)
+![MidasCivilRunAdapter](https://github.com/BHoM/documentation/blob/main/wiki/videos/MidasCivil_Toolkit/MidasCivilRunAdapter.gif)
 When pushing objects the adapter will read the current `.txt` file before pushing or create a new .txt file.
 
 ### Version
@@ -44,10 +44,10 @@ When pushing models lots of individual .txt files can be generated. Therefore, i
 
 Note: The filepath is the `.mcb` file, and not the Adapter object:
 
-![CombineTextFiles](https://github.com/BHoM/documentation/blob/master/wiki/images/MidasCivil_Toolkit/CombineTextFiles.PNG)
+![CombineTextFiles](https://github.com/BHoM/documentation/blob/main/wiki/images/MidasCivil_Toolkit/CombineTextFiles.PNG)
 
 ### Loading an .mct file to MidasCivil
-![MidasCivilLoadMCT](https://github.com/BHoM/documentation/blob/master/wiki/videos/MidasCivil_Toolkit/MidasCivilLoadMCT.gif)
+![MidasCivilLoadMCT](https://github.com/BHoM/documentation/blob/main/wiki/videos/MidasCivil_Toolkit/MidasCivilLoadMCT.gif)
 
 ## Adapter Specific Features
 ### Properties
@@ -68,6 +68,6 @@ To pull results from MidasCivil there some manual steps that must be carried out
 1. Display all results in MidasCivil.
 2. Export to Excel, do not change the file name.
 3. Save file to the same folder as the .mcb file.
-![Pull results from MidasCivil_Toolkit](https://github.com/BHoM/documentation/blob/master/wiki/videos/MidasCivil_Toolkit/PullResults.gif)
+![Pull results from MidasCivil_Toolkit](https://github.com/BHoM/documentation/blob/main/wiki/videos/MidasCivil_Toolkit/PullResults.gif)
 
 Please note that when pulling results from MidasCivil in some unit configurations there can be a small (0.2%) impact on the accuracy of results. This is due to the default setting of number of decimal places in the Style Dialogue and the exported results. To rectify this, simply increase the number of decimal places in the Style Dialogue before exporting the `.csv` files.
