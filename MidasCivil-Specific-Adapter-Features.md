@@ -73,8 +73,14 @@ To pull results from MidasCivil there some manual steps that must be carried out
 Please note that when pulling results from MidasCivil in some unit configurations there can be a small (0.2%) impact on the accuracy of results. This is due to the default setting of number of decimal places in the Style Dialogue and the exported results. To rectify this, simply increase the number of decimal places in the Style Dialogue before exporting the `.csv` files.
 
 ### MidasCivil Versions
-|MidasCivil Version | *VERSION | Notes |
-|:---|:---|:---|
+|MidasCivil Version | *VERSION | 
+|:---|:---|
 | MidasCivil 2018 v1.1 | 8.6.5 | 
+| MidasCivil 2019 v1.1 | 8.7.5 | 
 | MidasCivil 2019 v2.2 | 8.8.1 | 
 | MidasCivil 2020 v1.1 | 8.8.5 | 
+| MidasCivil 2020 v3.2 | 8.9.5 | 
+| MidasCivil 2022 v1.2 | 9.1.0 | 
+| MidasCivil 2022 v2.1 | 9.1.0 | 
+
+
