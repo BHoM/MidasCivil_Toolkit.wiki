@@ -80,6 +80,9 @@ Please note that when pulling results from MidasCivil in some unit configuration
 | MidasCivil 2019 v2.2 | 8.8.1 | 
 | MidasCivil 2020 v1.1 | 8.8.5 | 
 | MidasCivil 2020 v3.2 | 8.9.5 | 
+| MidasCivil 2021 v1.1 | 9.0.0 | 
+| MidasCivil 2021 v1.2 | 9.0.0 | 
+| MidasCivil 2021 v1.1 | 9.0.5 | 
 | MidasCivil 2022 v1.2 | 9.1.0 | 
 | MidasCivil 2022 v2.1 | 9.1.5 | 
 
