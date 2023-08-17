@@ -63,6 +63,12 @@ When a GravityLoad object is Pushed, it will be applied to all objects irrespect
 #### BarDistributedLoad/BarVaryingDistributedLoad/BarPointForce
 The distance used on a BarDistributedLoad BarVaryingDistrbutedLoad BarPointForce all use parametric distances when Pushed or Pulled to Midas. The MidasCivil_Toolkit has no way of distinguishing whether the object Pulled from MidasCivil_Toolkit is using an absolute or parametric distance, therefore users must always use parametric distances to comply with the BHoM objects.
 
+#### AreaDifferentialTemperautreLoad
+The differential temperature load in Midas takes a single input to define the temperature differential. It is centred about the origin, so will result in an equal temperature change top and bottom (see middle diagram below). Therefore, to achieve the desired temperature profile (right diagram) a constant offset needs to be applied using an `AreaUniformTemperatureLoad`.
+
+![image](https://github.com/BHoM/MidasCivil_Toolkit/assets/30078587/2b218589-49d6-4e7a-bca0-b87805c253b2)
+
+
 ### Pulling Results
 To pull results from MidasCivil there some manual steps that must be carried out first:
 1. Display all results in MidasCivil.
