@@ -92,4 +92,7 @@ Please note that when pulling results from MidasCivil in some unit configuration
 | MidasCivil 2022 v1.2 | 9.1.0 | 
 | MidasCivil 2023 v1.1 | 9.4.0 | 
 
+### Calculating the Shear Factor (Qby and Qbz)
+The shear factor is calculated by evaluating the first moment of area (Q) about the centroid and dividing by the thickness (T).
+![image](https://github.com/BHoM/MidasCivil_Toolkit/assets/30078587/2fe91087-1756-4bcf-8c8b-68dff8a457fc)
 
