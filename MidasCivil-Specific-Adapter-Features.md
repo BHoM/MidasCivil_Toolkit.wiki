@@ -73,7 +73,7 @@ The differential temperature load in Midas takes a single input to define the te
 To pull results from MidasCivil there some manual steps that must be carried out first:
 1. Display all results in MidasCivil.
 2. Export to Excel, do not change the file name.
-3. Save file to the same folder as the .mcb file.
+3. Save file to the same folder as the .mcb file in the Results folder.
 ![Pull results from MidasCivil_Toolkit](https://github.com/BHoM/documentation/blob/main/wiki/videos/MidasCivil_Toolkit/PullResults.gif)
 
 Please note that when pulling results from MidasCivil in some unit configurations there can be a small (0.2%) impact on the accuracy of results. This is due to the default setting of number of decimal places in the Style Dialogue and the exported results. To rectify this, simply increase the number of decimal places in the Style Dialogue before exporting the `.csv` files.
