@@ -76,6 +76,8 @@ When a material is pushed to MidasCivil, a user defined material will be created
 | BarTemperatureLoad | Element Temperatures |  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | AreaUniformlyDistributedLoad | Pressure Load|  |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
 | AreaTemperatureLoad | Element Temperatures | |<ul><li>[x] Create</li><li>[x] Read </li><li>[x] Update</li><li>[x] Delete </li></ul>  | 
+| ContourLoad | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
+| GeometricalLineLoad | _NotImplemented_ | |<ul><li>[ ] Create</li><li>[ ] Read </li><li>[ ] Update</li><li>[ ] Delete </li></ul>  | 
 
 ## Results
 Please note MidasCivil does not currently support the conversion of results to SI units, this has been raised here [#207](https://github.com/BHoM/MidasCivil_Toolkit/issues/207).
