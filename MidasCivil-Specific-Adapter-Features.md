@@ -23,7 +23,7 @@ Running the adapter will read the `.mct` file and breakdown all the sections in 
 When pushing objects the adapter will read the current `.txt` file before pushing or create a new .txt file.
 
 #### For MidasCivil NX
-The Adapter for MidasCivil NX does use an API and needs to be set up slightly differently. The Adapter still requires you to point to a `.mcb` file and running the adapter will open this file. 
+The Adapter for MidasCivil NX does use an API and needs to be set up slightly differently. The Adapter still requires you to point to a `.mcb` file, running the adapter will open this file. 
 
 Before running the adapter the MidasCivil NX application needs to be opened and connected to the API. To do this, navigate to the Apps tab, then open the API Settings and select Connect. Best practice is to connect to the API in the API Settings as this has proven more reliable, however the shortcut next to the API Settings can also be used. 
 
